@@ -1,0 +1,28 @@
+{
+  "places_count": 2444,
+  "vilnius": {
+    "code": "vilnius",
+    "name": "Vilnius",
+    "administrativeDivision": "Vilniaus miesto savivaldybė",
+    "countryCode": "LT",
+    "coordinates": {
+      "latitude": 54.68705,
+      "longitude": 25.28291
+    }
+  },
+  "forecast_creation_time_utc": "2026-12-10 20:17:39",
+  "forecast_rows": 86,
+  "first_forecast": {
+    "forecastTimeUtc": "2026-12-10 20:00:00",
+    "airTemperature": -0.9,
+    "feelsLikeTemperature": -6.6,
+    "windSpeed": 6,
+    "windGust": 10,
+    "windDirection": 185,
+    "cloudCover": 100,
+    "seaLevelPressure": 997,
+    "relativeHumidity": 89,
+    "totalPrecipitation": 0,
+    "conditionCode": "cloudy"
+  }
+}

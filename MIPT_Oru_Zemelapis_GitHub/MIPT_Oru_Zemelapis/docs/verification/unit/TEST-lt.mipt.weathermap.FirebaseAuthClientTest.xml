@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lt.mipt.weathermap.FirebaseAuthClientTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-10T20:56:53" hostname="MOTIEJUS_LOQ" time="11.011">
+  <properties/>
+  <testcase name="malformedTokenResponseIsRecoverableDataError" classname="lt.mipt.weathermap.FirebaseAuthClientTest" time="10.633"/>
+  <testcase name="mapsInvalidCredentialsWithoutExposingRawServerMessage" classname="lt.mipt.weathermap.FirebaseAuthClientTest" time="0.081"/>
+  <testcase name="refreshUsesEncodedTokenAndChecksUserIdentity" classname="lt.mipt.weathermap.FirebaseAuthClientTest" time="0.071"/>
+  <testcase name="invalidKeyMakesNoNetworkRequest" classname="lt.mipt.weathermap.FirebaseAuthClientTest" time="0.056"/>
+  <testcase name="rateLimitsAreReportedClearly" classname="lt.mipt.weathermap.FirebaseAuthClientTest" time="0.052"/>
+  <testcase name="signsInUsingFirebaseEndpointAndParsesServerTokens" classname="lt.mipt.weathermap.FirebaseAuthClientTest" time="0.057"/>
+  <testcase name="registrationUsesSignUpEndpoint" classname="lt.mipt.weathermap.FirebaseAuthClientTest" time="0.058"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

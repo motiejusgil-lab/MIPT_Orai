@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lt.mipt.weathermap.MainActivityTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-10T20:57:05" hostname="MOTIEJUS_LOQ" time="7.786">
+  <properties/>
+  <testcase name="searchFiltersVisiblePlaces" classname="lt.mipt.weathermap.MainActivityTest" time="4.448"/>
+  <testcase name="invalidEmailIsRejectedBeforeAuthentication" classname="lt.mipt.weathermap.MainActivityTest" time="0.59"/>
+  <testcase name="passwordsAreNotWrittenToSavedActivityState" classname="lt.mipt.weathermap.MainActivityTest" time="0.373"/>
+  <testcase name="unauthenticatedLaunchDoesNotRequestWeather" classname="lt.mipt.weathermap.MainActivityTest" time="0.328"/>
+  <testcase name="missingConfigurationOpensSetupAndDoesNotFakeLogin" classname="lt.mipt.weathermap.MainActivityTest" time="0.507"/>
+  <testcase name="rotationDuringAuthenticationPreservesOperationAndDeliversResultOnce" classname="lt.mipt.weathermap.MainActivityTest" time="0.51"/>
+  <testcase name="registrationThenLogoutReturnsToSignInInsteadOfSignUp" classname="lt.mipt.weathermap.MainActivityTest" time="0.571"/>
+  <testcase name="successfulAuthenticationLoadsPlacesAndLogoutReturnsToLogin" classname="lt.mipt.weathermap.MainActivityTest" time="0.457"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+]]></system-err>
+</testsuite>

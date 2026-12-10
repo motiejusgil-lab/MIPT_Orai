@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="en">
+    <string name="app_name">Weather Map</string>
+    <string name="tagline">LITHUANIA · MIPT PRACTICAL WORK</string>
+    <string name="welcome">Lithuanian weather.\nOne map.</string>
+    <string name="welcome_body">Sign in, pick a place and explore the latest weather forecast.</string>
+    <string name="sign_in">Sign in</string><string name="sign_up">Create account</string>
+    <string name="sign_out">Sign out</string><string name="email">Email</string>
+    <string name="password">Password</string><string name="confirm_password">Confirm password</string>
+    <string name="no_account">No account? Register</string><string name="have_account">Already registered? Sign in</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="reset_sent">If an account exists, a password reset email has been sent.</string>
+    <string name="invalid_email">Enter a valid email address.</string>
+    <string name="invalid_password">Use at least 6 characters for your password.</string>
+    <string name="password_mismatch">Passwords do not match.</string>
+    <string name="settings">Sign-in settings</string><string name="setup_title">Connect a Firebase project</string>
+    <string name="setup_body">1. Create a project in the Firebase console.\n2. Enable Email/Password in Authentication → Sign-in method.\n3. Copy the Web API Key from Project settings → General and enter it below.\n\nIf the key is not shown, add an Android app with package lt.mipt.weathermap and open google-services.json → api_key → current_key.\n\nThis is a public project identifier, not your account password.</string>
+    <string name="api_key_hint">Firebase Web API Key (AIza…)</string>
+    <string name="invalid_key">Enter a Firebase API key: AIza, 39 characters in total.</string>
+    <string name="setup_required">Connect your Firebase project once before signing in.</string>
+    <string name="setup_ready">Firebase settings saved. You can now create an account.</string>
+    <string name="save">Save</string><string name="cancel">Cancel</string><string name="close">Close</string>
+    <string name="loading">Loading…</string><string name="restoring_session">Checking your session…</string>
+    <string name="search_hint">Search places…</string><string name="all_regions">All municipalities</string>
+    <string name="refresh">Refresh</string><string name="places_count">Places found: %1$d</string>
+    <string name="places_preview">Showing the first %1$d. Refine your search or tap a point on the map.</string>
+    <string name="no_places">No matching places. Change the search or municipality.</string>
+    <string name="select_place">Tap a point on the map or select a place from the list.</string>
+    <string name="source">Weather data: LHMT · api.meteo.lt</string>
+    <string name="forecast_title">%1$s · forecast</string><string name="feels_like">Feels like %1$s °C</string>
+    <string name="weather_metrics">Wind %1$s m/s · Humidity %2$d %%\nPrecipitation %3$s mm · Pressure %4$s hPa</string>
+    <string name="forecast_issued">Forecast issued %1$s</string>
+    <string name="next_hours">Upcoming hours</string>
+    <string name="forecast_row">%1$s    %2$s °C\n%3$s · Wind %4$s m/s</string>
+    <string name="map_failed">The map could not be loaded. Select a place from the list.</string>
+    <string name="tiles_failed">Map background could not be loaded. Check your connection; place markers and the list remain available.</string>
+    <string name="error_network">Could not reach the server. Check your connection and try again.</string>
+    <string name="error_credentials">Incorrect email or password.</string>
+    <string name="error_email_exists">This email is already registered. Sign in or reset your password.</string>
+    <string name="error_rate_limit">Too many requests. Wait a little and try again.</string>
+    <string name="error_disabled">This account has been disabled or deleted.</string>
+    <string name="error_config">Check your Firebase API key and enable Email/Password sign-in.</string>
+    <string name="error_session">Your session expired. Sign in again.</string>
+    <string name="error_data">The server returned invalid data. Try refreshing later.</string>
+    <string name="error_server">The service is temporarily unavailable. Try again later.</string>
+    <string name="error_storage">Could not store your session securely. Please sign in again.</string>
+    <string name="condition_clear">Clear</string><string name="condition_partly_cloudy">Partly cloudy</string>
+    <string name="condition_cloudy">Cloudy</string><string name="condition_cloudy_clear">Cloudy with clear spells</string>
+    <string name="condition_light_rain">Light rain</string><string name="condition_rain">Rain</string>
+    <string name="condition_heavy_rain">Heavy rain</string><string name="condition_thunder">Thunderstorm</string>
+    <string name="condition_sleet">Sleet</string><string name="condition_light_snow">Light snow</string>
+    <string name="condition_snow">Snow</string><string name="condition_heavy_snow">Heavy snow</string>
+    <string name="condition_fog">Fog</string><string name="condition_unknown">Conditions unavailable</string>
+</resources>

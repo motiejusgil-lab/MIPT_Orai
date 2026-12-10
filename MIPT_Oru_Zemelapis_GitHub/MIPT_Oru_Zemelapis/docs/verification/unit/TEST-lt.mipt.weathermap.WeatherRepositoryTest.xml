@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lt.mipt.weathermap.WeatherRepositoryTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-10T20:57:13" hostname="MOTIEJUS_LOQ" time="0.019">
+  <properties/>
+  <testcase name="clockRollbackCannotKeepAnActuallyExpiredTokenAuthorized" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.007"/>
+  <testcase name="loginEnablesApiAndLogoutBlocksItAgain" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.002"/>
+  <testcase name="savedSessionIsVerifiedWithFirebaseBeforeApiAccess" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.004"/>
+  <testcase name="failedRefreshDoesNotSendWeatherRequest" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.0"/>
+  <testcase name="logoutDuringLoginCannotResurrectSessionOrDeliverStaleResult" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.001"/>
+  <testcase name="expiredTokenIsRefreshedBeforeWeatherRequest" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.001"/>
+  <testcase name="revokedSavedSessionNeverEnablesApi" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.001"/>
+  <testcase name="storageFailureDoesNotAuthorizeSession" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.001"/>
+  <testcase name="loggedOutUserCannotCallForecastApi" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.002"/>
+  <testcase name="loggedOutUserCannotCallPlacesApi" classname="lt.mipt.weathermap.WeatherRepositoryTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

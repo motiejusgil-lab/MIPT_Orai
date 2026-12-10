@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="lt.mipt.weathermap.DeviceChecksTest" tests="4" failures="0" errors="0" skipped="0" time="41.557" timestamp="2026-12-10T20:58:19" hostname="localhost">
+  <properties>
+    <property name="device" value="Pixel_6(AVD) - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="completeUiFlowAndLeafletRenderingWithExplicitTestServices" classname="lt.mipt.weathermap.DeviceChecksTest" time="18.085" />
+  <testcase name="realMeteoApiProvidesPlacesCoordinatesAndForecast" classname="lt.mipt.weathermap.DeviceChecksTest" time="2.886" />
+  <testcase name="keystoreEncryptsPersistsAndClearsTokens" classname="lt.mipt.weathermap.DeviceChecksTest" time="0.059" />
+  <testcase name="realFirebaseRegistrationLoginRefreshAndWeatherUi" classname="lt.mipt.weathermap.LiveFirebaseFlowTest" time="18.04" />
+</testsuite>

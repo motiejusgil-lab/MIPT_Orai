@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lt.mipt.weathermap.MeteoClientTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-10T20:57:12" hostname="MOTIEJUS_LOQ" time="0.242">
+  <properties/>
+  <testcase name="invalidPlaceCodeCannotBeUsedAsRequestPath" classname="lt.mipt.weathermap.MeteoClientTest" time="0.039"/>
+  <testcase name="forecastCacheExpiresAndClockRollbackDoesNotExtendIt" classname="lt.mipt.weathermap.MeteoClientTest" time="0.053"/>
+  <testcase name="forecastCacheIsBoundedWhenBrowsingManyPlaces" classname="lt.mipt.weathermap.MeteoClientTest" time="0.056"/>
+  <testcase name="logoutCacheClearForcesNewRequest" classname="lt.mipt.weathermap.MeteoClientTest" time="0.046"/>
+  <testcase name="placesAreCachedAndForceRefreshBypassesCache" classname="lt.mipt.weathermap.MeteoClientTest" time="0.048"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

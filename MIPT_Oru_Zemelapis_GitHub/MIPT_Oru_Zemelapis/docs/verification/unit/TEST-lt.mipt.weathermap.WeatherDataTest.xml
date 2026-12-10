@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lt.mipt.weathermap.WeatherDataTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-10T20:57:13" hostname="MOTIEJUS_LOQ" time="0.306">
+  <properties/>
+  <testcase name="searchIgnoresLithuanianDiacriticsAndCase" classname="lt.mipt.weathermap.WeatherDataTest" time="0.049"/>
+  <testcase name="mapPayloadKeepsNamesAsJsonData" classname="lt.mipt.weathermap.WeatherDataTest" time="0.035"/>
+  <testcase name="rejectsForecastForDifferentPlaceAndMalformedTime" classname="lt.mipt.weathermap.WeatherDataTest" time="0.034"/>
+  <testcase name="sortsForecastAndTreatsApiTimeAsUtc" classname="lt.mipt.weathermap.WeatherDataTest" time="0.037"/>
+  <testcase name="parsesCoordinatesAndLithuanianNames" classname="lt.mipt.weathermap.WeatherDataTest" time="0.05"/>
+  <testcase name="rejectsBrokenCoordinatesAndEmptyResults" classname="lt.mipt.weathermap.WeatherDataTest" time="0.059"/>
+  <testcase name="municipalityAndSearchFiltersAreCombined" classname="lt.mipt.weathermap.WeatherDataTest" time="0.041"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

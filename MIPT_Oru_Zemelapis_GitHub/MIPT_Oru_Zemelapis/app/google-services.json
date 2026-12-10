@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300264554613",
+    "project_id": "mipt-oru-zemelapis",
+    "storage_bucket": "mipt-oru-zemelapis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300264554613:android:ee3b7a18e3ca0f7fdc383c",
+        "android_client_info": {
+          "package_name": "lt.mipt.weathermap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCckAyG44UFtvybvFhd-iCtL8V8wzvqX8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

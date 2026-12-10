@@ -1,0 +1,8 @@
+<resources>
+    <item type="id" name="email"/><item type="id" name="password"/>
+    <item type="id" name="confirmation"/><item type="id" name="authenticate"/>
+    <item type="id" name="toggle_registration"/><item type="id" name="auth_settings"/>
+    <item type="id" name="search"/><item type="id" name="region"/>
+    <item type="id" name="refresh"/><item type="id" name="sign_out"/>
+    <item type="id" name="places_list"/><item type="id" name="status_message"/>
+</resources>

@@ -1,0 +1,3 @@
+# Optional: instead of entering the Firebase Web API key inside the app.
+# Copy to firebase.properties and provide your own project's Web API key.
+apiKey=
